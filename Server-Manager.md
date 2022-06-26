@@ -9,4 +9,4 @@ You can install the Server Manager manually or via File Getter.
 
 # Server Manager Manual Installation
 
-```wget https://github.com/nlagit/scripts/raw/main/servermanager.sh && chmod +x servermanager.sh && ./servermanager.sh```
+`wget https://github.com/nlagit/scripts/raw/main/servermanager.sh && chmod +x servermanager.sh && ./servermanager.sh`
