@@ -6,7 +6,7 @@ The Filegetter automatically downloads all our files.
 
 The installation command: 
 ```
-wget https://github.com/nicolaeser/scripts/raw/main/filegetter.sh && chmod +x filegetter.sh && ./filegetter.sh
+wget https://github.com/nicolaeser/small-scripts/raw/main/filegetter.sh && chmod +x filegetter.sh && ./filegetter.sh
 ```
 
 
